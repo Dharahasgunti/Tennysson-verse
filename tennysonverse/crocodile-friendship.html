@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Crocodile's Friendship - TENNYSON VERSE</title>
+    <!-- FontAwesome for the UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #3b82f6;
+            --primary-orange: #f97316;
+            --card-bg: #ffffff;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --bubble-bg: #08f437;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Fredoka', 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #f19c12; /* Consistent soft yellow comic backdrop */
+            background: linear-gradient(to bottom, #fef08a 0%, #fefec8 100%);
+            color: var(--text-dark);
+            min-height: 100vh;
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* --- STORY HOLDER CONTAINER --- */
+        .story-container {
+            width: 100%;
+            max-width: 900px;
+            background-color: #fffbeb; /* Clean page tint */
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            border: 3px solid #fef08a;
+        }
+
+        /* Header Layout */
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        header h1 span {
+            color: var(--primary-orange);
+        }
+
+        header h2 {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-top: 0.25rem;
+            text-shadow: 1px 1px 0px #ffffff;
+        }
+
+        /* --- COMIC ARTWORK PANEL --- */
+        .comic-art-panel {
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            border: 4px solid #ffffff;
+            margin-bottom: 2.5rem;
+            background-color: #e2e8f0;
+        }
+
+        .comic-art-panel img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- DIALOGUE & TEXT STREAM --- */
+        .story-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .story-content p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            padding: 1rem 1.5rem;
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border-left: 5px solid #cbd5e1;
+        }
+
+        .story-content p:has(strong) {
+            border-left-color: var(--primary-blue);
+            background-color: #eff6ff;
+        }
+
+        .story-content strong {
+            color: #1e40af;
+            font-size: 1.2rem;
+            display: block;
+            margin-top: 0.4rem;
+        }
+
+        /* --- MORAL BOX --- */
+        .moral-box {
+            background-color: #fef2f2;
+            border: 2px dashed #f87171;
+            border-radius: 16px;
+            padding: 1.5rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 10px rgba(239, 68, 68, 0.05);
+        }
+
+        .moral-box h3 {
+            color: #dc2626;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .moral-box p {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #991b1b;
+        }
+
+        /* --- NAVIGATION BUTTONS --- */
+        .button-wrapper {
+            text-align: center;
+        }
+
+        .back-home-btn {
+            background-color: var(--primary-orange);
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 0 #c2410c, 0 6px 10px rgba(0,0,0,0.1);
+            transition: transform 0.1s ease;
+        }
+
+        .back-home-btn:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #c2410c, 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 600px) {
+            .story-container { padding: 1.25rem; }
+            header h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="story-container">
+        
+        <!-- HEADER -->
+        <header>
+            <h1>Tennyson<span>Verse</span></h1>
+            <h2>The Crocodile's Friendship</h2>
+        </header>
+
+        <!-- COMIC GRID STRIP COMPONENT -->
+        <div class="comic-art-panel">
+            <img src="watermarked_img_8313127633718410987.png" alt="The Crocodile's Friendship Comic Strip">
+        </div>
+
+        <!-- TEXT STORY NARRATION -->
+        <div class="story-content">
+            <p><i class="fa-solid fa-book-open" style="color: var(--text-muted); margin-right: 6px;"></i> Once, a buffalo was grazing near a river. It felt thirsty and went to the river to drink water. While drinking, it accidentally stepped on a crocodile's tail.</p>
+            
+            <p>The crocodile became angry and shouted:
+                <strong>"Can't you see where you are walking?"</strong>
+            </p>
+            
+            <p>The buffalo calmly replied:
+                <strong>"I am sorry. I didn't do it on purpose."</strong>
+            </p>
+            
+            <p>The crocodile said:
+                <strong>"Sorry is not enough! I will teach you a lesson."</strong>
+            </p>
+            
+            <p>The buffalo became frightened and pleaded:
+                <strong>"Please forgive me this time."</strong>
+            </p>
+            
+            <p><i class="fa-solid fa-clock" style="color: var(--text-muted); margin-right: 6px;"></i> After thinking for a while, the crocodile said:
+                <strong>"All right, I will forgive you. But from now on, you must be my friend."</strong>
+            </p>
+            
+            <p>The buffalo agreed happily. From that day, they became friends.</p>
+            
+            <p>Every day, the buffalo would come to the river, and the crocodile would talk with it. As time passed, their friendship grew stronger.</p>
+            
+            <p>One day, the crocodile asked:
+                <strong>"Friend, why do you always come here alone?"</strong>
+            </p>
+            
+            <p>The buffalo replied:
+                <strong>"I live nearby. I come here to drink water and rest."</strong>
+            </p>
+            
+            <p>The crocodile then said:
+                <strong>"You are a good friend. Whenever you need help, call me."</strong>
+            </p>
+            
+            <p>The buffalo thanked the crocodile.</p>
+        </div>
+
+        <!-- MORAL SEGMENT -->
+        <div class="moral-box">
+            <h3><i class="fa-solid fa-star"></i> Moral</h3>
+            <p>True friendship is built on understanding, forgiveness, and helping one another.</p>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="button-wrapper">
+            <a href="index.html" class="back-home-btn"><i class="fa-solid fa-house"></i> Back to Home</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
